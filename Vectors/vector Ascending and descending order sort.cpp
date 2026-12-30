@@ -12,5 +12,9 @@ int main(){
     for(auto x:v){
         cout<<x<<" ";
     }
+    sort(v.begin(),v.end());
+    for(auto x:v){
+        cout<<x<<" ";
+    }
     return 0;
 }
